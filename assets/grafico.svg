@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-label="Distância de leitura por nível tipográfico do cartaz da demo">
+<rect width="880" height="420" fill="#f4e9c8"/>
+<text x="36" y="42" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#1d1a16">De quantos metros se lê cada linha?</text>
+<text x="36" y="66" font-family="Arial, sans-serif" font-size="14" fill="#5a4a33">Cartaz "Noite do Lambe" em A3 — regra de sinalização: 25,4 mm de letra ≈ 6 m de leitura confortável</text>
+<text x="176" y="104" text-anchor="end" font-family="Arial, sans-serif" font-size="15" fill="#1d1a16">título</text>
+<rect x="190" y="78" width="521.7" height="38" fill="#c93b2a"/>
+<text x="721.7" y="104" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1d1a16">9,3 m</text>
+<text x="198" y="104" font-family="Arial, sans-serif" font-size="13" fill="#f4e9c8">150pt</text>
+<text x="176" y="176" text-anchor="end" font-family="Arial, sans-serif" font-size="15" fill="#1d1a16">subtítulo</text>
+<rect x="190" y="150" width="185.1" height="38" fill="#1d6f5c"/>
+<text x="385.1" y="176" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1d1a16">3,3 m</text>
+<text x="198" y="176" font-family="Arial, sans-serif" font-size="13" fill="#f4e9c8">54pt</text>
+<text x="176" y="248" text-anchor="end" font-family="Arial, sans-serif" font-size="15" fill="#1d1a16">data · hora · local</text>
+<rect x="190" y="222" width="140.3" height="38" fill="#1d1a16"/>
+<text x="340.3" y="248" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1d1a16">2,5 m</text>
+<text x="198" y="248" font-family="Arial, sans-serif" font-size="13" fill="#f4e9c8">40pt</text>
+<text x="176" y="320" text-anchor="end" font-family="Arial, sans-serif" font-size="15" fill="#1d1a16">chamada</text>
+<rect x="190" y="294" width="117.8" height="38" fill="#d98a1f"/>
+<text x="317.8" y="320" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1d1a16">2,1 m</text>
+<text x="198" y="320" font-family="Arial, sans-serif" font-size="13" fill="#f4e9c8">34pt</text>
+<line x1="638.8" y1="66" x2="638.8" y2="348" stroke="#1d1a16" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="638.8" y="372" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1d1a16">alvo: 8 m</text>
+<text x="36" y="402" font-family="Arial, sans-serif" font-size="12" fill="#5a4a33">ARA 833 · Cartazes &amp; Lambe-lambes — gráfico gerado pelo próprio código (comando grafico)</text>
+</svg>
