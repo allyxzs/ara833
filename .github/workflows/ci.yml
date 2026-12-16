@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara833
+          ./bin/ara833 --version
+          node --test tests/*.test.ts
+      - name: Demonstração determinística
+        run: ./bin/ara833 demo
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara833 grafico > /tmp/ara833-grafico.svg
+          diff assets/grafico.svg /tmp/ara833-grafico.svg
+      - name: Cartaz e grade do exemplo
+        run: |
+          ./bin/ara833 legibilidade exemplo/cartaz-show.json
+          ./bin/ara833 cartaz exemplo/cartaz-show.json --svg /tmp/ara833-cartaz.svg
+          ./bin/ara833 grade 6 2.2
